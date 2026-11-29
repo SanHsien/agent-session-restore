@@ -221,3 +221,7 @@ uv run mypy src
 ## 授權條款 (License)
 
 MIT License. Copyright (c) 2026 SanHsien.
+
+---
+
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/SanHsien)
